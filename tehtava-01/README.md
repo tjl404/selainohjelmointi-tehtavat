@@ -1,0 +1,31 @@
+# Tehtävä 1
+
+## 1. JS-GENERAL-T-BASICS-1
+
+**a.** `"intomieli"`
+Merkkijono eli String tarkoittaa tekstiä. "intomieli" on merkkijono, koska se on kirjoitettu lainausmerkkien sisään.
+
+**b.** `==`
+Kaksi yhtäsuuruusmerkkiä tarkoittaa vertailua. Niillä tarkistetaan, ovatko kaksi arvoa yhtä suuret tai samanarvoiset. Vertailun tulos on true tai false.  == voi muuttaa arvojen tietotyyppejä vertailun aikana. Sen takia esim. 5 == "5" tulos on true, kuten myös 5 == 5. 
+
+**c.** `===`
+Kolme yhtäsuuruusmerkkiä tarkistaa ovatko kaksi arvoa täsmälleen samat sekä arvoltaan että tietotyypiltään, se ei muuta tietotyyppiä vertailun aikana. 
+
+Esimerkiksi 5 === "5" on false, koska toinen on luku ja toinen merkkijono, mutta 5 === 5 on true.
+
+**d.** `"Se" + " " + "on" + " " + "totta" + "."`
+Plusmerkillä yhdistetään merkkijonoja toisiinsa. Tässä yhdistetään sanat ja välilyönnit yhdeksi lauseeksi, jonka tuloksena on: Se on totta.
+
+**e.** `var port = 3001; var currentPort = port || 3000;`
+Muuttujan currentPort arvo on 3001. 
+
+Muuttujalle port annetaan arvoksi 3001. Operaattori || tarkistaa, onko port- muuttujalla totuusarvon näkökulmasta kelvollinen arvo. Koska arvo 3001 on truthy, muuttuja currentPort saa arvoksi 3001.
+
+Jos port olisi falsy (esim. undefined, null tai 0), || palauttaisi oikean puolen arvon, jolloin currentPort saisi arvon 3000. Näin 3000 toimii oletusarvona.
+
+**f.**
+Tulostuu: Rahaa ei ole. 
+
+Ohjelma tarkistaa, onko muuttujan saldo arvo tosi vai epätosi. Koska arvo on 0, se tulkitaan epätodeksi. Siksi if-lohkoa ei suoriteta vaan siirrytään else-osaan, jolloin tulostuu "Rahaa ei ole".
+
+0 on yksi JavaScriptin falsy-arvoista. Muita ovat esimerkiksi "", null, undefined ja NaN.

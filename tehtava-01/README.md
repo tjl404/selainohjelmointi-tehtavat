@@ -29,3 +29,20 @@ Tulostuu: Rahaa ei ole.
 Ohjelma tarkistaa, onko muuttujan saldo arvo tosi vai epätosi. Koska arvo on 0, se tulkitaan epätodeksi. Siksi if-lohkoa ei suoriteta vaan siirrytään else-osaan, jolloin tulostuu "Rahaa ei ole".
 
 0 on yksi JavaScriptin falsy-arvoista. Muita ovat esimerkiksi "", null, undefined ja NaN.
+
+## 2. JS-GENERAL-T-BASICS-2
+
+Koodi ei toimi oikein, koska muuttuja cNumber on määritetty const-komennolla. Se tarkoittaa, että muuttujan arvoa ei voida myöhemmin muuttaa. Kun koodissa yritetään muuttaa sen arvo viidestä kuuteen, JavaScript antaa virheilmoituksen. 
+
+Koodin voi korjata muuttamalla const- komento let- komennoksi, koska let sallii arvon muuttamisen. Korjattuna koodi tulostaa ensin 25 ja sitten 30.
+
+## 3. JS-GENERAL-P-BASICS-1
+
+
+## 4. JS-GENERAL-P-BASICS-2
+
+
+## 5. JS-ARRAY-BASICS-2
+
+
+## 6. JS-ARRAY-P-ARRAY-PROPERTIES-1

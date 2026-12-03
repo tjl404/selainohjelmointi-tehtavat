@@ -43,10 +43,17 @@ Koodi on tiedostossa [kohta3.js](kohta3.js).
 
 ![Tulos](kuvat/kohta3a.png)
 
+### b) Numeroiden yhteenlasku(lista)
+Koodi on tiedostossa [kohta3.js](kohta3.js).
 
+![Tulos](kuvat/kohta3b.png)
 
 
 ## 4. JS-GENERAL-P-BASICS-2
+
+Koodi on tiedostossa [kohta4.js](kohta4.js)
+
+![Tulos](kuvat/fizzbuzz.teht4.png)
 
 
 ## 5. JS-ARRAY-BASICS-2

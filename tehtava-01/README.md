@@ -69,3 +69,34 @@ Koodi on tiedostossa [kohta4.js](kohta4.js)
 
 ## 6. JS-ARRAY-P-ARRAY-PROPERTIES-1
 
+Koko koodi on tiedostossa [kohta6.js](kohta6.js).
+
+### a) Taulukon pituus
+
+```js
+let distances = [165, 626, 148, 12, 81, 181];
+console.log(distances.length);
+```
+
+![Tulos](kuvat/kohta6.teht1.png)
+
+### b) Etäisyyksien lisääminen
+
+```js
+distances.push(8);
+distances.push(533);
+distances.push(76);
+console.log(distances);
+```
+
+![Tulos](kuvat/kohta6.teht2.png)
+
+### c) Luvun 148 poistaminen
+
+```js
+let index = distances.indexOf(148);
+distances.splice(index, 1);
+console.log(distances);
+```
+
+![Tulos](kuvat/kohta6.teht3.png)

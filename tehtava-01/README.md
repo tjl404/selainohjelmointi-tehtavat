@@ -38,6 +38,13 @@ Koodin voi korjata muuttamalla const- komento let- komennoksi, koska let sallii 
 
 ## 3. JS-GENERAL-P-BASICS-1
 
+### a) Parilliset luvut 20–200
+Koodi on tiedostossa [kohta3.js](kohta3.js).
+
+![Tulos](kuvat/kohta3a.png)
+
+
+
 
 ## 4. JS-GENERAL-P-BASICS-2
 

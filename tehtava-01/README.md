@@ -56,7 +56,16 @@ Koodi on tiedostossa [kohta4.js](kohta4.js)
 ![Tulos](kuvat/fizzbuzz.teht4.png)
 
 
-## 5. JS-ARRAY-BASICS-2
+## 5. JS-ARRAY-T-BASICS-2
+
+**a.** Kyllä. Sama taulukko voi sisältää useita erilaisia tietotyyppejä, kuten numeroita, merkkijonoja ja objekteja.
+
+**b.**
+- `push()` muuttaa alkuperäistä taulukkoa lisäämällä siihen uuden alkion.
+- `toReversed()` palauttaa uuden, käännetyn kopion. Alkuperäinen taulukko ei muutu.
+
+**c.** Taulukon pituutta tarkistaessa käytetään ominaisuutta (property) length. Se kertoo taulukon alkioiden lukumäärän. Siksi sitä käytetään ilman sulkeita: taulukko.length.
 
 
 ## 6. JS-ARRAY-P-ARRAY-PROPERTIES-1
+
